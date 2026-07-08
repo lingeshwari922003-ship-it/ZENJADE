@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>post page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="img.3kurXwUpkPe2xRQTW3PP4QHaHa" alt="img" id="img">
+
+    
+    <div class="postimg">
+        <img src="img2.webp" alt="img2" id="img2">
+
+        <button id="post" onclick="changeimg()">Post</button>
+     
+    </div>
+    <div class="comment">
+        <a href="comment.html"><button id="comment-button">Comment </button></a>
+       
+    </div>
+    <div>
+        <button id="share">Share</button>
+    </div>
+    <div class="like-button">
+        <button id="like" onclick="changecolor()">Like</button>
+    </div>
+
+    <script>
+        
+        var popup = document.querySelector(".popup")
+        var type = document.getElementById("type")
+        var commentbutton = document.getElementById("comment-button")
+        commentbutton.addEventListener("click", function (event) {
+            event.preventDefault;
+            popup.style.display = "block";
+            add.style.display = "block";
+        })
+
+        var popup = document.querySelector(".popup")
+        var type = document.getElementById("type")
+        var add = document.getElementById("add")
+        add.addEventListener("click",function(event){
+            event.preventDefault;
+            var createElement="div"
+            popup.style.display="none";
+             
+            
+        })
+
+
+          function changecolor() {
+            var div = document.querySelector(".like-button")
+
+            like.style.backgroundColor = "green";
+
+        }
+
+    </script>
+</body>
+
+</html>
